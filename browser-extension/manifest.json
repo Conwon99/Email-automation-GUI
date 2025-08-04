@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "CSV Processor Website Helper",
+  "version": "1.0",
+  "description": "Adds overlay widgets to websites for email management",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["overlay.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CSV Processor Helper"
+  }
+} 

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 18px;
+      color: #1f2937;
+    }
+    .status {
+      padding: 8px;
+      background: #f3f4f6;
+      border-radius: 4px;
+      margin-bottom: 16px;
+      font-size: 12px;
+    }
+    .button {
+      width: 100%;
+      padding: 8px 12px;
+      background: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+    .button:hover {
+      background: #2563eb;
+    }
+    .button.secondary {
+      background: #f3f4f6;
+      color: #374151;
+      border: 1px solid #d1d5db;
+    }
+    .button.secondary:hover {
+      background: #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>CSV Processor Helper</h1>
+  </div>
+  
+  <div class="status">
+    <strong>Widget Status:</strong> Active on all websites
+  </div>
+  
+  <button class="button" id="toggle-widget">
+    Toggle Widget
+  </button>
+  
+  <button class="button secondary" id="open-dashboard">
+    Open Dashboard
+  </button>
+  
+  <button class="button secondary" id="settings">
+    Settings
+  </button>
+  
+  <script src="popup.js"></script>
+</body>
+</html> 
